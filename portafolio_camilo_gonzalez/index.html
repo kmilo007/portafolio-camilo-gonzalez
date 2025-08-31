@@ -1,0 +1,292 @@
+<!DOCTYPE html> <!-- Declara el tipo de documento: HTML5 para que el navegador use el modo estándar -->
+<html lang="es"> <!-- Raíz del documento; lang="es" ayuda a accesibilidad y SEO indicando idioma español -->
+<head> <!-- Metadatos y recursos que no se muestran directamente en la página -->
+    <meta charset="UTF-8"> <!-- Codificación de caracteres: permite tildes/ñ correctamente -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace el layout responsive en móviles -->
+    <title> Portafolio-Profesional-Camilo Gonzalez-desarrollador </title> <!-- Título que aparece en la pestaña del navegador -->
+    <link rel="preload" href="css/normalize.css" as="style"> <!-- Pista al navegador: prioriza descargar normalize.css como estilo -->
+    <link rel="stylesheet" href="css/normalize.css"> <!-- Resetea estilos por defecto de los navegadores para partir de una base consistente -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"> <!-- Fuente Inter desde Google Fonts con varios pesos -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"> <!-- Iconos de Font Awesome (versión 6.4.0) -->
+    <link rel="preload" href="css/styles.css" as="style"> <!-- Pista: precarga tu hoja de estilos principal -->
+    <link href="css/styles.css" rel="stylesheet"> <!-- Hoja de estilos principal del sitio -->
+</head>
+<body> <!-- Contenido visible de la página -->
+    <!-- Loading Screen -->
+    <div id="loader" class="loader"> <!-- Contenedor de la pantalla de carga; se suele ocultar al terminar el JS -->
+        <div class="loader-content"> <!-- Agrupa el contenido del loader para centrar/animar -->
+            <div class="loader-circle"></div> <!-- Elemento visual (círculo animado) del loader -->
+            <p>Carganding...</p> <!-- Mensaje de estado mientras carga -->
+        </div>
+    </div>
+
+ <!--boton para e modo noche-->
+   
+
+    <!--header con navegacion-->
+    <header class="header" id="header"> <!-- Encabezado fijo o superior del sitio con id para estilos/JS -->
+        <div class="contenedor"> <!-- Contenedor con ancho máximo y padding horizontal -->
+            <div class="nav-wrapper"> <!-- Envoltura para alinear logo, nav y botón hamburguesa -->
+                <div class="logo"> <!-- Zona del logotipo -->
+                    <h1 class="logo-text"> Camilo Gonzalez </h1> <!-- Nombre como marca; span para acento visual -->
+                </div>
+                <nav class="navegacion-principal" id="nav"> <!-- Navegación principal; id para controlar con JS (menú móvil) -->
+                    <a href="#inicio" class="nav-link active">Inicio</a> <!-- Enlace interno que baja/scroll a la sección #inicio -->
+                    <a href="#sobre-mi" class="nav-link">Sobre Mí</a> <!-- Enlace a sección "Sobre Mí" -->
+                    <a href="#habilidades" class="nav-link">Habilidades</a> <!-- Enlace a sección "Habilidades" -->
+                    <a href="#portafolio" class="nav-link">Portafolio</a> <!-- Enlace a sección "Portafolio" -->
+    
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu"> <!-- Botón hamburguesa para abrir/cerrar el menú en móviles -->
+                    <span class="hamburger"></span> <!-- Span estilizado como las 3 líneas del icono hamburguesa -->
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!--seccion portada-->
+    <section class="hero" id="inicio"> <!-- Sección hero (portada) con id que coincide con el enlace de navegación -->
+        <div class="hero-background"> <!-- Capa de fondo del hero (gradientes/animaciones) -->
+            <div class="hero-particles"></div> <!-- Subcapa para partículas o efectos decorativos -->
+        </div>
+        <div class="contenido-hero contenedor"> <!-- Contenido principal del hero dentro de un contenedor centrado -->
+            <div class="hero-text fade-in"> <!-- Columna de texto del hero; clase para animar aparición -->
+               <!-- Texto introductorio corto -->
+                <h1 class="hero-title"> <!-- Título principal grande -->
+                    <span class="highlight">Camilo Andres Gonzalez Guzman</span> <!-- Span para resaltar el nombre -->
+                </h1>
+                <h2 class="hero-subtitle">Desarrollador Front End </h2> <!-- Subtítulo con el rol -->
+                <p class="hero-description"> <!-- Descripción breve de propuesta de valor -->
+                    «La mejor forma de predecir el futuro es crearlo.» – Alan Kay
+                </p>
+                <div class="hero-buttons"> <!-- Grupo de botones de acción -->
+                    <a href="#portafolio" class="btn-primary">Ver Portafolio</a> <!-- CTA principal al portafolio -->
+                  
+                </div>
+            </div>
+
+            <div class="hero-image fade-in-right"> <!-- Columna visual del hero; animación entrando desde la derecha -->
+                <div class="image-container"> <!-- Contenedor para controlar bordes/sombras -->
+                    <div class="image-border"></div> <!-- Marco decorativo alrededor de la imagen -->
+                    <div class="profile-image"> <!-- Lugar de la imagen de perfil (aquí un icono) -->
+                       <img src="img/profile.jpg" alt="Usuario" class="icono-usuario"> <!-- Icono de usuario como placeholder -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator"> <!-- Indicador para sugerir que se puede hacer scroll -->
+            <div class="scroll-arrow"></div> <!-- Flecha animada hacia abajo -->
+        </div>
+    </section>
+
+     <!--seccion sobre mi-->
+    <section class="sobre-mi section" id="sobre-mi"> <!-- Sección "Sobre Mí" con clases para estilos generales de sección -->
+        <div class="contenedor"> <!-- Centra y limita el ancho del contenido -->
+            <div class="section-header"> <!-- Cabecera común de secciones (título + divisor) -->
+                <h2 class="section-title">Sobre Mí</h2> <!-- Título de la sección -->
+                <div class="section-divider"></div> <!-- Línea/divisor decorativo bajo el título -->
+            </div>
+            <div class="sobre-mi-content"> <!-- Layout en columnas: texto y razones/skills -->
+                <div class="sobre-mi-text"> <!-- Columna izquierda con el texto descriptivo -->
+                    <p class="intro-text"> <!-- Párrafo destacado inicial -->
+                        Soy un desarrollador principiante el cual es un entuciasta sobre las nuevas tecnologias 
+                        y la programacion para crear nuevas y mejores herramientas.
+                    </p>
+                    <p> <!-- Segundo párrafo con experiencia y enfoque -->
+                        cuento con experiencia en lenguajes como java ,javascript y en
+                        frameworks como react y react native
+                    </p>
+                    <div class="stats-grid"> <!-- Grid de estadísticas (proyectos, años, clientes) -->
+                        <div class="stat-item"> <!-- Tarjeta de estadística -->
+                            <h3>10+</h3> <!-- Valor numérico destacado -->
+                            <p>Proyectos Completados</p> <!-- Etiqueta de la métrica -->
+                        </div>
+                        <div class="stat-item">
+                            <h3>2+</h3>
+                            <p>Años de formacion como ingeniero de software</p>
+                        </div>
+                       
+                    </div>
+                </div>
+                <div class="sobre-mi-skills"> <!-- Columna derecha: por qué elegirte -->
+                    <h3>¿Por qué elegirme?</h3> <!-- Subtítulo de la columna -->
+                    <div class="skills-list"> <!-- Lista de razones/ventajas con iconos -->
+                        <div class="skill-item"> <!-- Ítem 1 -->
+                            <i class="fas fa-code"></i> <!-- Icono representativo -->
+                            <div>
+                                <h4>Cónstante Aprendizaje</h4> <!-- Título de la ventaja -->
+                                <p>Como estudiante sigo nutriendome con nuevas tecnologias, nuevas formas de programar</p> <!-- Descripción -->
+                            </div>
+                        </div>
+                      
+                        <div class="skill-item"> <!-- Ítem 3 -->
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Trabajo en Equipo</h4>
+                                <p>Me adapto muy rapido a el trabajo en equipo con gannas de poder sumar y con comunicacion 
+                                    asertiva para poder solucionar las dificultades que se presenten
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+   <!--seccion de habilidades-->
+    <section class="habilidades section" id="habilidades"> <!-- Sección de habilidades técnicas -->
+        <div class="contenedor">
+            <div class="section-header">
+                <h2 class="section-title">Habilidades Técnicas</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="skills-container"> <!-- Contenedor de categorías (Frontend/Backend) -->
+                <div class="skills-category"> <!-- Categoría Frontend -->
+                    <h3>Frontend</h3>
+                    <div class="skills-grid"> <!-- Grid de tarjetas de skill -->
+                        <div class="skill-card"> <!-- Tarjeta HTML5 -->
+                            <div class="skill-icon">
+                                <i class="fab fa-html5"></i> <!-- Icono de HTML5 -->
+                            </div>
+                            <h4>HTML5</h4> <!-- Nombre de la habilidad -->
+                            <div class="skill-bar"> <!-- Barra de progreso de la habilidad -->
+                                <div class="skill-progress" data-skill="35"></div> <!-- Relleno de la barra; data-skill usado por JS para animar porcentaje -->
+                            </div>
+                            <span class="skill-percentage">35%</span> <!-- Texto del porcentaje -->
+                        </div>
+                        <div class="skill-card"> <!-- Tarjeta CSS3 -->
+                            <div class="skill-icon">
+                                <i class="fab fa-css3-alt"></i>
+                            </div>
+                            <h4>CSS3</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-skill="15"></div>
+                            </div>
+                            <span class="skill-percentage">15%</span>
+                        </div>
+                        <div class="skill-card"> <!-- Tarjeta JavaScript -->
+                            <div class="skill-icon">
+                                 <i class="fa-brands fa-java"></i>
+                            </div>
+                            <h4>Java</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-skill="35"></div>
+                            </div>
+                            <span class="skill-percentage">35%</span>
+                        </div>
+                        <div class="skill-card"> <!-- Tarjeta React -->
+                            <div class="skill-icon">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <h4>React</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-skill="10"></div>
+                            </div>
+                            <span class="skill-percentage">10%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-category"> <!-- Categoría Backend -->
+                    <h3>Backend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card"> <!-- Tarjeta Node.js -->
+                            <div class="skill-icon">
+                               <i class="fa-solid fa-database"></i>
+                            </div>
+                            <h4>Maria db</h4>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-skill="25"></div>
+                            </div>
+                            <span class="skill-percentage">25%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!--seccion de portafolio-->
+    <section class="portafolio section" id="portafolio"> <!-- Sección de proyectos -->
+        <div class="contenedor">
+            <div class="section-header">
+                <h2 class="section-title">Portafolio</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="portfolio-filters"> <!-- Botones para filtrar por categoría -->
+                <button class="filter-btn active" data-filter="all">Todos</button> <!-- data-filter controla qué items mostrar -->
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+                <button class="filter-btn" data-filter="escritorio">Escritorio</button>
+                
+            </div>
+            <div class="portfolio-grid"> <!-- Grid contenedor de tarjetas de proyecto -->
+                <div class="portfolio-item" data-category="web"> <!-- Ítem categorizado como "web" para el filtro -->
+                    <div class="portfolio-image"> <!-- Contenedor de imagen/placeholder del proyecto -->
+                        <div class="project-placeholder">
+                            <i class="fas fa-laptop-code"></i> <!-- Icono placeholder si no hay imagen -->
+                        </div>
+                        <div class="portfolio-overlay"> <!-- Capa que aparece al pasar el mouse -->
+                            <div class="portfolio-content"> <!-- Contenido dentro del overlay -->
+                                <h3> landing page JVL solutions</h3> <!-- Nombre del proyecto -->
+                                <p>Se dio soporte en la creacion de la landing page de la empresa JVL solutions en la cual me encuentro haciendo
+                                    mis practicas profesionales.
+                                </p> <!-- Breve descripción -->
+                                <div class="portfolio-links"> <!-- Enlaces a demo y repositorio -->
+                                    <a href="https://jvl-solutions.com/" class="portfolio-link"><i class="fas fa-eye"></i></a> <!-- Enlace a demo/vista -->
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web"> <!-- Ítem "pagina web 2" -->
+                    <div class="portfolio-image">
+                        <div class="project-placeholder">
+                            <i class="fa-solid fa-bread-slice"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Panaderia el checho</h3>
+                                <p>Pagina web de una panaderia en la cual se muestra informacion de la panaderia como productos 
+                                    y recetas.
+                                </p>
+                                <div class="portfolio-links">
+                                    
+                                    <a href="https://github.com/kmilo007/panaderia-el-checho" class="portfolio-link"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="escritorio"> <!-- Ítem "web" -->
+                    <div class="portfolio-image">
+                        <div class="project-placeholder">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-content">
+                                <h3>Inventario Biblioteca</h3>
+                                <p>Sistema de inventario para una biblioteca ficticia en la cual se daba la administracion
+                                    del inventario de dicha biblioteca.
+                                </p>
+                                <div class="portfolio-links">
+                                   
+                                    <a href="https://github.com/kmilo007" class="portfolio-link"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+           
+            </div> <!-- Fin grid portafolio -->
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Volver arriba"> <!-- Botón flotante para hacer scroll al inicio -->
+        <i class="fas fa-arrow-up"></i> <!-- Icono de flecha hacia arriba -->
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script> <!-- Carga el archivo JS principal que maneja interacciones/animaciones -->
+</body>
+</html> <!-- Fin del documento HTML -->
